@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+.container{
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 ;
+}
+.card {
+    padding: 30px;
+    color: white;
+}
+.card h2{
+    font-size: 22px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+.card p{
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+.card button{
+    padding: 15px;
+    background: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+.card button{
+} 
+/*specific card colors*/.sedans{
+    background-color: orange;
+}
+.suvs{background: #016972;
+}
+.luxury{
+    background: #00403f;
+}
+/*Buttons text color*/.sedans button{
+    color: #e28525;
+}
+.suvs button {
+    color: #016972;
+}
+.luxury{
+    background: #00403f;
+}
